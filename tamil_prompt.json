@@ -1,0 +1,44 @@
+{
+  "reusable_video_prompt_template": {
+    "framework": "SCALE",
+    "template_instructions": "Replace the bracketed [VARIABLES] below with your desired scene details while keeping the cultural authenticity and cinematic structure intact.",
+    "variables": {
+      "[SCENE_THEME]": "e.g., Pongal harvest gathering, Tamil wedding courtyard, twilight temple festival, Chettinad family feast",
+      "[HUMAN_GUESTS_DESCRIPTION]": "e.g., Multi-generational Tamil family and guests in crisp white gold-bordered veshtis and vibrant Kanjeevaram silk sarees with fresh jasmine (mallipoo) in their hair and traditional temple jewelry",
+      "[CREATURE_1_NAME_AND_LOOK]": "e.g., Kolam-Puli — a cat-sized terracotta-furred mythical pet with shifting white rice-flour kolam patterns, tiny brass salangai anklets, and a lotus-bud tail",
+      "[CREATURE_2_NAME_AND_LOOK]": "e.g., Mayil-Kili — a fluffy peacock-blue bird-fox hybrid with mango-leaf ears and a glowing golden beak that chimes softly",
+      "[CAMERA_ANGLE_AND_FRAMING]": "e.g., Eye-level medium-wide tracking shot transitioning into a low-angle hero frame, rule-of-thirds composition",
+      "[HUMAN_ACTIONS]": "e.g., Guests greeting with warm Vanakkam gestures, laughing, serving brass davara filter coffee, and tossing marigold petals",
+      "[CREATURE_ACTIONS]": "e.g., Bounding playfully across the floor without smudging the kolam, nuzzling a guest's silk veshti, and perching on a shoulder while releasing subtle golden sparkles",
+      "[TAMIL_LOCATION_SETTING]": "e.g., Open-air Chettinad heritage courtyard (mutram) in Tamil Nadu with Athangudi red oxide floors, carved Burma teak pillars, mango-leaf thoranams, brass urulis, and a distant temple gopuram",
+      "[TIME_AND_LIGHTING]": "e.g., Early morning golden-hour sunlight streaming into the courtyard with soft volumetric sunbeams and warm rim-lighting",
+      "[VISUAL_STYLE_AND_PALETTE]": "e.g., Photorealistic live-action blended seamlessly with tactile CGI creature rendering, warm South Indian cinema color grading, terracotta, brass gold, and jewel tones, 24fps"
+    },
+    "scale_prompt": {
+      "subject": {
+        "human_guests": "[HUMAN_GUESTS_DESCRIPTION]",
+        "invented_mythical_pets": [
+          "[CREATURE_1_NAME_AND_LOOK]",
+          "[CREATURE_2_NAME_AND_LOOK]"
+        ]
+      },
+      "composition": {
+        "shot_design": "[CAMERA_ANGLE_AND_FRAMING]",
+        "depth_and_focus": "Cinematic shallow depth of field with warm foreground bokeh from traditional brass lamps and sharp focus on fabric textures, facial expressions, and creature details."
+      },
+      "action": {
+        "guest_interactions": "[HUMAN_ACTIONS]",
+        "creature_interactions": "[CREATURE_ACTIONS]"
+      },
+      "location": {
+        "environment": "[TAMIL_LOCATION_SETTING]",
+        "cultural_theme": "[SCENE_THEME]"
+      },
+      "esthetic": {
+        "lighting": "[TIME_AND_LIGHTING]",
+        "look_and_feel": "[VISUAL_STYLE_AND_PALETTE]"
+      }
+    },
+    "ready_to_paste_master_prompt": "[CAMERA_ANGLE_AND_FRAMING] set in [TAMIL_LOCATION_SETTING] during [SCENE_THEME]. [HUMAN_GUESTS_DESCRIPTION] are seen [HUMAN_ACTIONS]. Interacting naturally with the guests are two completely original, fantastical Tamil-inspired pets: [CREATURE_1_NAME_AND_LOOK], and [CREATURE_2_NAME_AND_LOOK], who are [CREATURE_ACTIONS]. Illuminated by [TIME_AND_LIGHTING], rendered in [VISUAL_STYLE_AND_PALETTE]."
+  }
+}
